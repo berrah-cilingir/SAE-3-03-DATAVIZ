@@ -179,6 +179,18 @@ header p{
   border-radius: 10px;
 }
 
+.tab-menu li.tab-active[data-target="bresil"] {
+  background-color: var(--black);
+  color: var(--light-green);
+  font-weight: 700;
+}
+
+.tab-menu li.tab-active[data-target="chine"] {
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  font-weight: 700;
+}
+
 /* ----- SECTION MAP ----- */
 
 .map-section{

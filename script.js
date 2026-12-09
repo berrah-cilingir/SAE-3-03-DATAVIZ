@@ -28,19 +28,6 @@ function tabs() {
     });
     if (link.classList.contains("tab-active")) {
       toggle(link.dataset.target);
-      if (link.dataset.target == "chine") {
-        link.style.color = "var(--light-green)";
-        link.style.backgroundColor = "var(--dark-green)";
-        link.style.fontWeight = "700";
-      } else if (link.dataset.target == "bresil") {
-        link.style.color = "var(--light-green)";
-        link.style.backgroundColor = "var(--black)";
-        link.style.fontWeight = "700";
-      } else {
-        link.style.color = "var(--dark-green)";
-        link.style.backgroundColor = "var(--light-green)";
-        link.style.fontWeight = "400";
-      }
     }
   });
 }
