@@ -31,7 +31,7 @@
 
 :root {
   --light-green: #ecf39e;
-  --bright-green: #f0ff2a;
+  --bright-green: #F0FF2A;
   --mid-green: #4f772d;
   --dark-green: #132a13;
   --red: #941b0c;
@@ -42,7 +42,7 @@ body {
   margin: 0;
   font-family: "Georgia", serif;
   background-color: var(--bright-green);
-  padding-inline: 8dvw;
+  padding-inline: 5dvw;
 }
 
 html {
@@ -60,6 +60,24 @@ h1 {
   z-index: 100;
   width: fit-content;
   border-radius: 10px;
+}
+
+h2{
+  font-family: "Jomhuria", sans-serif;
+  font-size: 4rem;
+  margin-block: 1rem;
+}
+
+h3{
+  font-family: "Jomhuria", sans-serif;
+  font-size: 3rem;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+  width: fit-content;
+  padding: 0.1em;
 }
 
 /* ----- BARRE DE NAVIGATION ----- */
@@ -86,12 +104,11 @@ nav ul {
 }
 
 nav li {
-  list-style-type: none;
+  list-style: none;
   padding: 0.5rem 1rem;
 }
 
 nav a {
-  text-decoration: none;
   color: var(--black);
 }
 
@@ -123,7 +140,33 @@ nav a:active {
 
 header {
   width: 100%;
+  height: 87vh;
   position: relative;
+  background-image: url(images/header-background.jpg);
+  background-position: top center;
+  background-size: cover;
+  border-radius: 10px;
+  margin-bottom: 5em;
+}
+
+header h1{
+  /* margin-top: 50%; */
+  position: relative;
+  top: 25%;
+  left: -1%;
+}
+
+header p{
+  background-color: var(--bright-green);
+  max-width: 575px;
+  border-radius: 10px;
+  padding-block: 1.5em;
+  padding-inline: 2em 1.5em;
+  font-size: 1.15rem;
+
+  position: relative;
+  top: 28%;
+  left: -1%;
 }
 
 .header-background {
@@ -134,4 +177,123 @@ header {
   top: 0;
   left: 0;
   border-radius: 10px;
+}
+
+/* ----- SECTION MAP ----- */
+
+.map-section{
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  padding: 0.5em 1em;
+  border-radius: 10px;
+}
+
+.map-section h2{
+  text-align: center;
+}
+
+/* ----- ONGLETS ----- */
+
+.tab-menu{
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.tab-menu li{
+  background-color: var(--light-green);
+  color: #132a13;
+  border-radius: 10px;
+}
+
+.tab-active{
+  border-radius: 10px 10px 0 0 !important;
+  border-bottom: #ecf39e 3px solid;
+  margin-bottom: -1px;
+}
+
+.tab-menu a{
+  display: inline-flex;
+  padding: 1rem;
+}
+
+
+/* ----- ETUDES DE CAS ----- */
+
+.case-study-section{
+  border-radius: 10px;
+  padding: 0.5em 1em 2em;
+  background-color: var(--mid-green);
+  color: var(--light-green);
+}
+
+.section-bresil{
+  background-color: var(--black);
+}
+
+.section-chine{
+  background-color: var(--dark-green);
+}
+
+
+.tab-content{
+  padding: 0.5rem;
+  border-radius: 0 10px 10px 10px;
+}
+
+.tab-content h3{
+  margin-block: 2rem 1rem;
+  line-height: 70%;
+}
+
+/* ----- FOOTER ----- */
+
+footer{
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  margin-bottom: 5em;
+  padding: 5em 8% 0.5em;
+  border-radius: 0 0 10px 10px;
+  font-size: 1.1rem;
+}
+
+footer .logo{
+  width: 130px;
+  height: auto;
+}
+
+.footer-links{
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 2rem;
+  width: fit-content;
+}
+
+.footer-content{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-message{
+  display: flex;
+  gap: 2em;
+  align-items: center;
+  line-height: 150%;
+}
+
+.logo-message p{
+  width: 280px;
+}
+
+.brandmark{
+  text-align: center;
+  font-style: italic;
+  margin-top: 20px;
+  font-size: 1rem;
 }
