@@ -118,10 +118,16 @@ h1 {
 
 p {
     color: var(--light-green);
+    max-width: 700px;
 }
 canvas{
     background-color: whitesmoke;
     padding: 15px;
     border-color: var(--bright-green) ;
     border-radius: 10px;
+}
+
+.article{
+    display: flex;
+    gap: 40px;
 }
