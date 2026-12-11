@@ -11,25 +11,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 1991,
-    "Forestarea": 612671000,
-    "Forestarea (km2)": 6126710,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 1992,
     "Forestarea": 606898700,
     "Forestarea (km2)": 6068987,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 1993,
-    "Forestarea": 601126400,
-    "Forestarea (km2)": 6011264,
     "Country Area": 8515767
   },
   {
@@ -43,25 +27,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 1995,
-    "Forestarea": 589581800,
-    "Forestarea (km2)": 5895818,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 1996,
     "Forestarea": 583809540,
     "Forestarea (km2)": "5838095,4",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 1997,
-    "Forestarea": 578037250,
-    "Forestarea (km2)": "5780372,5",
     "Country Area": 8515767
   },
   {
@@ -75,25 +43,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 1999,
-    "Forestarea": 566492700,
-    "Forestarea (km2)": 5664927,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2000,
     "Forestarea": 560720400,
     "Forestarea (km2)": 5607204,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2001,
-    "Forestarea": 557157060,
-    "Forestarea (km2)": "5571570,6",
     "Country Area": 8515767
   },
   {
@@ -107,25 +59,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2003,
-    "Forestarea": 550030460,
-    "Forestarea (km2)": "5500304,6",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2004,
     "Forestarea": 546467200,
     "Forestarea (km2)": 5464672,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2005,
-    "Forestarea": 542903940,
-    "Forestarea (km2)": "5429039,4",
     "Country Area": 8515767
   },
   {
@@ -139,25 +75,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2007,
-    "Forestarea": 535777300,
-    "Forestarea (km2)": 5357773,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2008,
     "Forestarea": 532214000,
     "Forestarea (km2)": 5322140,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2009,
-    "Forestarea": 528650720,
-    "Forestarea (km2)": "5286507,2",
     "Country Area": 8515767
   },
   {
@@ -171,25 +91,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2011,
-    "Forestarea": 523171740,
-    "Forestarea (km2)": "5231717,4",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2012,
     "Forestarea": 521256030,
     "Forestarea (km2)": "5212560,3",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2013,
-    "Forestarea": 519340350,
-    "Forestarea (km2)": "5193403,5",
     "Country Area": 8515767
   },
   {
@@ -203,25 +107,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2015,
-    "Forestarea": 515508930,
-    "Forestarea (km2)": "5155089,3",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2016,
     "Forestarea": 512880500,
     "Forestarea (km2)": 5128805,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2017,
-    "Forestarea": 510252130,
-    "Forestarea (km2)": "5102521,3",
     "Country Area": 8515767
   },
   {
@@ -235,14 +123,6 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2019,
-    "Forestarea": 504995300,
-    "Forestarea (km2)": 5049953,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2020,
     "Forestarea": 502366880,
     "Forestarea (km2)": "5023668,8",
@@ -251,25 +131,9 @@
   {
     "Entity": "Brazil",
     "Code": "BRA",
-    "Year": 2021,
-    "Forestarea": 499110820,
-    "Forestarea (km2)": "4991108,2",
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
     "Year": 2022,
     "Forestarea": 495854800,
     "Forestarea (km2)": 4958548,
-    "Country Area": 8515767
-  },
-  {
-    "Entity": "Brazil",
-    "Code": "BRA",
-    "Year": 2023,
-    "Forestarea": 492598720,
-    "Forestarea (km2)": "4925987,2",
     "Country Area": 8515767
   },
   {
