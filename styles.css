@@ -71,6 +71,13 @@ h2{
 h3{
   font-family: "Jomhuria", sans-serif;
   font-size: 3rem;
+  margin-bottom: 1.5em;
+}
+
+h4{
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-top: 0.5em;
 }
 
 a{
@@ -197,7 +204,7 @@ header p{
   background-color: var(--dark-green);
   color: var(--light-green);
   padding: 0.5em 1em;
-  border-radius: 10px;
+  border-radius: 10px 10px 0 0;
 }
 
 .map-section h2{
@@ -236,30 +243,83 @@ header p{
 /* ----- ETUDES DE CAS ----- */
 
 .case-study-section{
-  border-radius: 10px;
-  padding: 0.5em 1em 2em;
+  border-radius: 0 0 10px 10px;
+  padding: 1em 4em 3em;
   background-color: var(--mid-green);
   color: var(--light-green);
 }
 
-.section-bresil{
-  background-color: var(--black);
-}
-
-.section-chine{
-  background-color: var(--dark-green);
-}
-
-
 .tab-content{
-  padding: 0.5rem;
-  border-radius: 0 10px 10px 10px;
+  padding-block: 1rem;
 }
 
 .tab-content h3{
   margin-block: 2rem 1rem;
   line-height: 70%;
 }
+
+.section-bresil{
+  background-color: var(--black);
+  border-radius: 0 10px 10px 10px;
+}
+
+.section-chine{
+  background-color: var(--dark-green);
+  border-radius: 10px;
+}
+
+.chine-p1{
+  display: flex;
+  width: 100%;
+  /* flex-wrap: wrap; */
+  /* align-items: center; */
+  justify-content: space-between;
+  position: relative;
+  gap: 1rem;
+}
+
+.tab-content p{
+  max-width: 780px;
+  width: auto;
+  font-size: 1.12rem;
+}
+
+.tab-content p, .tab-content h3, .tab-content h4{
+  padding-left: 2.5rem;
+}
+
+.chine-p1 img{
+  position: relative;
+  width: 30%;
+  height: auto;
+  min-width: 345px;
+  align-self: center;
+  object-fit: contain;
+  background-color: var(--mid-green);
+  padding-block: 1.5rem  2rem;
+  padding-inline: 2rem 4.5rem;
+  right: -1%;
+  border-radius: 10px;
+}
+
+@media screen and (width<=1024px){
+  .chine-p1{
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .chine-p1 img{
+    padding: 0;
+    border: 5px solid var(--mid-green);
+  }
+  .tab-content{
+  padding-inline: 1.5rem;
+}
+.tab-content p, .tab-content h3, .tab-content h4{
+  padding-left: 0;
+}
+}
+
+
 
 /* ----- FOOTER ----- */
 
@@ -283,6 +343,7 @@ footer .logo{
   grid-template-columns: 1fr 1fr;
   row-gap: 2rem;
   width: fit-content;
+  font-weight: 700;
 }
 
 .footer-content{
@@ -290,6 +351,7 @@ footer .logo{
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .logo-message{
