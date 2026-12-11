@@ -32,6 +32,16 @@ function tabs() {
   });
 }
 
+fetch("data.json")
+  .then((response) => response.json())
+  .then((data) => {
+    console.log(data);
+    data.forEach((country) => {
+      console.log(country);
+        
+    });
+  });
+
 document.addEventListener("DOMContentLoaded", function () {
   tabs();
 });

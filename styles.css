@@ -200,6 +200,17 @@ header p{
   border-radius: 10px;
 }
 
+.map-container{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 2em 0.5em;
+}
+
+.map{
+  width: 100%;
+}
+
 .map-section h2{
   text-align: center;
 }
