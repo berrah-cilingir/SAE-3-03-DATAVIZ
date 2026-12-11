@@ -6,8 +6,8 @@
 
 /* Petit graphique sur la page */
 .chart-container {
-    width: 300px;
-    height: 200px;
+    width: 400px;
+    height: 300px;
     cursor: pointer;
 }
 
