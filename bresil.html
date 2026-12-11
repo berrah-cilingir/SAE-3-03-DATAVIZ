@@ -4,14 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Graphique du brésil</title>
+    <link rel="stylesheet" href="bresil.css"/>
 </head>
 <body>
+<!-- Petit graphique sur la page -->
+    <div class="chart-container">
+     <canvas id="ChartBresil"></canvas>
+    </div>
 
-<div>
-    <canvas id="myChart"></canvas>
-</div>
-
-</body>
+<!-- Fenêtre pop-up -->
+    <div class="overlay">
+        <div class="popup">
+            <button class="close">&times;</button>
+            <canvas class="zoomChart"></canvas>
+        </div>
+    </div>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="bresil.js"></script>
