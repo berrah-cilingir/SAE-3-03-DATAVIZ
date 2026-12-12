@@ -200,6 +200,18 @@ header p{
   border-radius: 10px;
 }
 
+.map-section h2{
+  text-align: center;
+}
+
+.filter-checkboxes{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
 .map-container{
   display: flex;
   justify-content: center;
@@ -207,13 +219,18 @@ header p{
   margin: 2em 0.5em;
 }
 
-.map{
+.map-container > svg{
   width: 100%;
+  height: auto;
 }
 
-.map-section h2{
+.map-title{
   text-align: center;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1.2rem;
 }
+
 
 /* ----- ONGLETS ----- */
 
