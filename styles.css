@@ -31,7 +31,7 @@
 
 :root {
   --light-green: #ecf39e;
-  --bright-green: #F0FF2A;
+  --bright-green: #f0ff2a;
   --mid-green: #4f772d;
   --dark-green: #132a13;
   --red: #941b0c;
@@ -62,18 +62,20 @@ h1 {
   border-radius: 10px;
 }
 
-h2{
+h2 {
   font-family: "Jomhuria", sans-serif;
   font-size: 4rem;
   margin-block: 1rem;
+  font-weight: 400;
 }
 
-h3{
+h3 {
   font-family: "Jomhuria", sans-serif;
   font-size: 3rem;
+  font-weight: 400;
 }
 
-a{
+a {
   text-decoration: none;
   color: inherit;
   width: fit-content;
@@ -149,14 +151,14 @@ header {
   margin-bottom: 5em;
 }
 
-header h1{
+header h1 {
   /* margin-top: 50%; */
   position: relative;
   top: 25%;
   left: -1%;
 }
 
-header p{
+header p {
   background-color: var(--bright-green);
   max-width: 575px;
   border-radius: 10px;
@@ -193,48 +195,65 @@ header p{
 
 /* ----- SECTION MAP ----- */
 
-.map-section{
+.map-section {
   background-color: var(--dark-green);
   color: var(--light-green);
   padding: 0.5em 1em;
   border-radius: 10px;
 }
 
-.map-section h2{
+.map-section h2 {
   text-align: center;
 }
 
-.filter-checkboxes{
+.filter-checkboxes {
   width: 100%;
   display: flex;
   justify-content: center;
   gap: 2rem;
   flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 1.1rem;
 }
 
-.map-container{
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.checkbox input {
+  accent-color: var(--bright-green);
+}
+
+.checkbox input:checked {
+  border: 3px solid var(--bright-green);
+  background-color: var(--light-green);
+  color: #f0ff2a;
+}
+
+.map-container {
   display: flex;
   justify-content: center;
   width: 100%;
   margin: 2em 0.5em;
 }
 
-.map-container > svg{
+.map-container > svg {
   width: 100%;
   height: auto;
 }
 
-.map-title{
+.map-title {
   text-align: center;
   font-weight: 700;
   font-style: italic;
   font-size: 1.2rem;
 }
 
-
 /* ----- ONGLETS ----- */
 
-.tab-menu{
+.tab-menu {
   display: flex;
   list-style: none;
   padding: 0;
@@ -243,55 +262,53 @@ header p{
   align-items: center;
 }
 
-.tab-menu li{
+.tab-menu li {
   background-color: var(--light-green);
   color: #132a13;
   border-radius: 10px;
 }
 
-.tab-active{
+.tab-active {
   border-radius: 10px 10px 0 0 !important;
   border-bottom: #ecf39e 3px solid;
   margin-bottom: -1px;
 }
 
-.tab-menu a{
+.tab-menu a {
   display: inline-flex;
   padding: 1rem;
 }
 
-
 /* ----- ETUDES DE CAS ----- */
 
-.case-study-section{
+.case-study-section {
   border-radius: 10px;
   padding: 0.5em 1em 2em;
   background-color: var(--mid-green);
   color: var(--light-green);
 }
 
-.section-bresil{
+.section-bresil {
   background-color: var(--black);
 }
 
-.section-chine{
+.section-chine {
   background-color: var(--dark-green);
 }
 
-
-.tab-content{
+.tab-content {
   padding: 0.5rem;
   border-radius: 0 10px 10px 10px;
 }
 
-.tab-content h3{
+.tab-content h3 {
   margin-block: 2rem 1rem;
   line-height: 70%;
 }
 
 /* ----- FOOTER ----- */
 
-footer{
+footer {
   background-color: var(--dark-green);
   color: var(--light-green);
   margin-bottom: 5em;
@@ -300,12 +317,12 @@ footer{
   font-size: 1.1rem;
 }
 
-footer .logo{
+footer .logo {
   width: 130px;
   height: auto;
 }
 
-.footer-links{
+.footer-links {
   display: grid;
   grid-template-rows: 1fr 1fr;
   grid-template-columns: 1fr 1fr;
@@ -313,25 +330,25 @@ footer .logo{
   width: fit-content;
 }
 
-.footer-content{
+.footer-content {
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-.logo-message{
+.logo-message {
   display: flex;
   gap: 2em;
   align-items: center;
   line-height: 150%;
 }
 
-.logo-message p{
+.logo-message p {
   width: 280px;
 }
 
-.brandmark{
+.brandmark {
   text-align: center;
   font-style: italic;
   margin-top: 20px;
