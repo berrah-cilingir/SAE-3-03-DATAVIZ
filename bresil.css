@@ -131,3 +131,8 @@ canvas{
     display: flex;
     gap: 40px;
 }
+
+.bresil-img {
+    border: 30px solid var(--mid-green);
+    border-radius: 10px;
+}
