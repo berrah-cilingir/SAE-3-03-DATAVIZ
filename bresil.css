@@ -127,7 +127,50 @@ canvas{
     border-radius: 10px;
 }
 
-.article{
+.article {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+}
+
+.article p {
+    flex: 1;
+    max-width: 700px;
+}
+
+/* Modification à partir d'ici */
+.image-wrapper {
+    width: 45%;
+    /* il permet d'empêcher le flexbox de réduire sa taille automatique */
+    flex-shrink: 0;
+    padding: 50px;
+    background-color: var(--mid-green);
+    border-radius: 20px 0 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.image-wrapper::after {
+    /* permet de créer des éléments décoratifs sans avoir besoin de les ajouter dans mon HTML. */
+    content: "";
+    /* permet de créer ce pseudo-élément. Même s'il est vide, il peut être stylisé. */
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 8vw;
+    height: 100%;
+    background-color: var(--mid-green);
+}
+
+.bresil-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* .article{
     display: flex;
     gap: 40px;
 }
@@ -135,4 +178,4 @@ canvas{
 .bresil-img {
     border: 30px solid var(--mid-green);
     border-radius: 10px;
-}
+} */
