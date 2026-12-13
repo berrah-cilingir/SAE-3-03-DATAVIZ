@@ -95,26 +95,26 @@ document.addEventListener("DOMContentLoaded", function () {
               current_path.style.fill = "var(--red)";
               current_path.style.stroke = "var(--black)";
             } else if (evolution < 0) {
-              current_path.style.fill = "var(--light-green)";
+              current_path.style.fill = "var(--orange)";
               current_path.style.stroke = "var(--dark-green)";
-            } else if (evolution <= -10) {
+            } else  {
               current_path.style.fill = "var(--black)";
             }
 
             // Application des filtres
             if (checkboxe1.checked) {
-              current_path.style.display = "";
+              current_path.style.opacity = 1;
             } else if (checkboxe2.checked) {
               if (evolution >= 0) {
-                current_path.style.display = "none";
+                current_path.style.opacity = 0.075;
               } else {
-                current_path.style.display = "";
+                current_path.style.opacity = 1;
               }
             } else {
               if (evolution < 0) {
-                current_path.style.display = "none";
+                current_path.style.opacity = 0.075;
               } else {
-                current_path.style.display = "";
+                current_path.style.opacity = 1;
               }
             }
           });

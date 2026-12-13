@@ -34,6 +34,7 @@
   --bright-green: #f0ff2a;
   --mid-green: #4f772d;
   --dark-green: #132a13;
+  --orange: #F54B21 ;
   --red: #941b0c;
   --black: #220901;
 }
@@ -244,11 +245,79 @@ header p {
   height: auto;
 }
 
+.map-container > svg path{
+  transition: opacity 0.3s ease-in-out;
+}
+
 .map-title {
   text-align: center;
   font-weight: 700;
   font-style: italic;
   font-size: 1.2rem;
+}
+
+/* ------------------------légende */
+
+.legend{
+  border: var(--light-green) 3px double;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  padding: 1em 2em;
+  margin: 2.25em 2.5em;
+}
+
+.legend-title{
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-block: 0.4em 0.75em;
+}
+
+.legend ul{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  row-gap: 1em;
+  padding-left: 1em;
+  margin-block: 0.5em;
+}
+
+.legend ul li{
+  display: flex;
+  gap: 0.5em;
+}
+
+.swatch{
+  display: block;
+  content: "";
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--light-green);
+}
+
+.swatch-gain-10{
+  background-color: var(--dark-green);
+}
+
+.swatch-gain-5{
+  background-color: var(--mid-green);
+}
+
+.swatch-gain-0{
+  background-color: var(--light-green);
+}
+
+.swatch-loss-0{
+  background-color: var(--orange);
+}
+
+.swatch-loss-5{
+  background-color: var(--red);
+}
+
+.swatch-none{
+  background-color: var(--black);
 }
 
 /* ----- ONGLETS ----- */
