@@ -256,19 +256,23 @@ header p {
   font-size: 1.2rem;
 }
 
+.map-annee-debut{
+  text-decoration: underline;
+}
+
 /* ------------------------légende */
 
 .legend{
-  border: var(--light-green) 3px double;
+  border: var(--light-green) 3px solid;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
   max-width: 450px;
   padding: 1em 2em;
-  margin: 2.25em 2.5em;
+  margin-block: 2.25em;
 }
 
-.legend-title{
+.legend-title, .timeline-wrapper>p{
   font-weight: 700;
   font-size: 1.15rem;
   margin-block: 0.4em 0.75em;
@@ -278,6 +282,7 @@ header p {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr;
+  column-gap: 1.75em;
   row-gap: 1em;
   padding-left: 1em;
   margin-block: 0.5em;
@@ -318,6 +323,91 @@ header p {
 
 .swatch-none{
   background-color: var(--black);
+}
+
+/* ------------------------timeline filter */
+
+.legend-timeline-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 2.5em;
+  flex-wrap: wrap;
+}
+
+.timeline-wrapper{
+  width: 60%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 0.5em 3.5em;
+  margin-inline: auto;
+}
+
+.timeline{
+  width: 100%;
+  height: .12rem;
+  padding: 0.15rem;
+  list-style-type: none;
+  background-color: var(--orange);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.timeline:first-child{
+  left: 0;
+}
+
+.timeline li{
+  position: relative;
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline li::before{
+  position: absolute;
+  content: "";
+  width: 1.4em;
+  height: 1.4em;
+  border-radius: 99px;
+  left: 50%;
+  top: 0%;
+  background-color: var(--light-green);
+  border: solid 2px var(--orange);
+  z-index: 50;
+  transform: translate(-50%, -50%);
+}
+
+.timeline li:hover{
+  /* transform-origin: center;
+  transform: scale(1.2); */
+  cursor: pointer;
+}
+
+.timeline .title{
+  position: relative;
+  width: fit-content;
+  top: 1.5em;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.year-active::before{
+  background-color: var(--orange) !important;
+  border-color: #ecf39e !important;
+  border-width: 4.5px !important;
+  box-shadow: 0px 0px 0px 2px var(--orange);
+}
+
+.year-active .title{
+  text-decoration: underline;
 }
 
 /* ----- ONGLETS ----- */

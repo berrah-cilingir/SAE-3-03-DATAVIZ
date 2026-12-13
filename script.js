@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {
             } else if (evolution < 0) {
               current_path.style.fill = "var(--orange)";
               current_path.style.stroke = "var(--dark-green)";
-            } else  {
+            } else {
               current_path.style.fill = "var(--black)";
             }
 
@@ -129,5 +129,26 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       });
       colorer();
+
+      // Timeline
+      const timeline = document.querySelectorAll(".timeline li");
+      timeline.forEach((year) => {
+        console.log(year);
+        year.addEventListener("click", () => {
+          console.log("CLICK TIME");
+          anneeDebut = year.dataset["year"];
+          // Changement dynamique du titre de la carte
+          document.getElementById("map-annee-debut").innerText = anneeDebut;
+
+          // Supression de la classe pour tous les éléments
+          timeline.forEach((li) => {
+            li.classList.remove("year-active");
+          });
+
+          // Ajout d'une classe pour l'élément cliqué'
+          year.classList.add("year-active");
+          colorer();
+        });
+      });
     });
 });
