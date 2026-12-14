@@ -1,4 +1,4 @@
-/* ----- GÉNÉRAL ----- */
+/* ----- GÉNÉRAL -----
 
 *,
 *::before,
@@ -51,7 +51,7 @@ html {
 
 /* ----- TITRES ET TEXTES ----- */
 
-h1 {
+/* h1 {
   font-family: "Jomhuria", sans-serif;
   font-size: 5rem;
   margin: 0;
@@ -60,11 +60,11 @@ h1 {
   z-index: 100;
   width: fit-content;
   border-radius: 10px;
-}
+} */
 
 /* ----- BARRE DE NAVIGATION ----- */
 
-nav {
+/* nav {
   width: 100%;
   position: sticky;
   z-index: 999;
@@ -121,7 +121,7 @@ nav a:active {
 
 /* ----- HEADER ----- */
 
-header {
+/* header {
   width: 100%;
   position: relative;
 }
@@ -134,4 +134,474 @@ header {
   top: 0;
   left: 0;
   border-radius: 10px;
+} */ 
+
+/* ----- GÉNÉRAL ----- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("fonts/georgia.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("fonts/georgia-bold.woff2") format("woff2");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("fonts/georgia-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("fonts/georgia-bold-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+}
+
+:root {
+  --light-green: #ecf39e;
+  --bright-green: #F0FF2A;
+  --mid-green: #4f772d;
+  --dark-green: #132a13;
+  --red: #941b0c;
+  --black: #220901;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: var(--bright-green);
+  padding-inline: 5dvw;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ----- TITRES ET TEXTES ----- */
+
+h1 {
+  font-family: "Jomhuria", sans-serif;
+  font-size: 5rem;
+  margin: 0;
+  padding: 0.2em 0.5em;
+  background-color: var(--bright-green);
+  z-index: 100;
+  width: fit-content;
+  border-radius: 10px;
+}
+
+h2 {
+  font-family: "Jomhuria", sans-serif;
+  font-size: 4rem;
+  margin-block: 1rem;
+}
+
+h3 {
+  font-family: "Jomhuria", sans-serif;
+  font-size: 3rem;
+  margin-bottom: 1.5em;
+}
+
+h4 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-top: 0.5em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  width: fit-content;
+  padding: 0.1em;
+}
+
+/* ----- BARRE DE NAVIGATION ----- */
+
+nav {
+  width: 100%;
+  position: sticky;
+  z-index: 999;
+
+  padding: 0.5rem 0.75rem;
+
+  font-family: "Jomhuria";
+  font-size: 2.25rem;
+  letter-spacing: 1%;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  list-style: none;
+  padding: 0.5rem 1rem;
+}
+
+nav a {
+  color: var(--black);
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: var(--dark-green);
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.home-link {
+  margin-right: auto;
+}
+
+.home-link a {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 2.75rem;
+}
+
+/* ----- HEADER ----- */
+
+header {
+  width: 100%;
+  height: 87vh;
+  position: relative;
+  background-image: url(images/header-background.jpg);
+  background-position: top center;
+  background-size: cover;
+  border-radius: 10px;
+  margin-bottom: 5em;
+}
+
+header h1 {
+  /* margin-top: 50%; */
+  position: relative;
+  top: 25%;
+  left: -1%;
+}
+
+header p {
+  background-color: var(--bright-green);
+  max-width: 575px;
+  border-radius: 10px;
+  padding-block: 1.5em;
+  padding-inline: 2em 1.5em;
+  font-size: 1.15rem;
+
+  position: relative;
+  top: 28%;
+  left: -1%;
+}
+
+.header-background {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: 10px;
+}
+
+.tab-menu li.tab-active[data-target="bresil"] {
+  background-color: var(--black);
+  color: var(--light-green);
+  font-weight: 700;
+}
+
+.tab-menu li.tab-active[data-target="chine"] {
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  font-weight: 700;
+}
+
+/* ----- SECTION MAP ----- */
+
+.map-section {
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  padding: 0.5em 1em;
+  border-radius: 10px 10px 0 0;
+}
+
+.map-section h2 {
+  text-align: center;
+}
+
+/* ----- ONGLETS ----- */
+
+.tab-menu {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.tab-menu li {
+  background-color: var(--light-green);
+  color: #132a13;
+  border-radius: 10px;
+}
+
+.tab-active {
+  border-radius: 10px 10px 0 0 !important;
+  border-bottom: #ecf39e 3px solid;
+  margin-bottom: -1px;
+}
+
+.tab-menu a {
+  display: inline-flex;
+  padding: 1rem;
+}
+
+
+/* ----- ETUDES DE CAS ----- */
+
+.case-study-section {
+  border-radius: 0 0 10px 10px;
+  padding: 1em 4em 3em;
+  background-color: var(--mid-green);
+  color: var(--light-green);
+}
+
+.tab-content {
+  padding-block: 1rem;
+}
+
+.tab-content h3 {
+  margin-block: 2rem 1rem;
+  line-height: 70%;
+}
+
+.section-bresil {
+  background-color: var(--black);
+  border-radius: 0 10px 10px 10px;
+}
+
+.section-chine {
+  background-color: var(--dark-green);
+  border-radius: 10px;
+  padding-inline: 10px;
+}
+
+.section-chine>* {
+  margin-block: 5vh;
+}
+
+.chine-p1,
+.chine-p2 {
+  display: flex;
+  width: 100%;
+  /* flex-wrap: wrap; */
+  /* align-items: center; */
+  justify-content: space-between;
+  position: relative;
+  gap: 1rem;
+}
+
+.chine-p2 {
+  flex-direction: row-reverse;
+  padding-inline-end: 10vw;
+}
+
+.tab-content p {
+  max-width: 72ch;
+  width: auto;
+  font-size: 1.12rem;
+}
+
+.tab-content p,
+.tab-content h3,
+.tab-content h4 {
+  padding-left: 2.5rem;
+}
+
+.chine-p1 img,
+.chine-p2 .chine-graph {
+  position: relative;
+  width: 30%;
+  height: auto;
+  min-width: 345px;
+  align-self: center;
+  object-fit: contain;
+  background-color: var(--mid-green);
+  padding-block: 1.5rem 2rem;
+  padding-inline: 2rem 4.5rem;
+  right: -2%;
+  border-radius: 10px;
+}
+
+.chine-p2 .chine-graph {
+  left: -2%;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  /* justify-content: space-around; */
+  gap: 20px;
+  width: 30%;
+  min-width: fit-content;
+}
+
+.chine-graph-2 {
+  position: relative;
+  left: 8px;
+}
+
+.chine-graph-exp-1,
+.chine-graph-exp-2,
+.chine-graph-exp-3 {
+  max-width: 100%;
+  background-color: var(--mid-green);
+  border: solid var(--light-green);
+  border-radius: 10px;
+  padding: 10px;
+  position: absolute;
+  z-index: 5;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+.chine-graph-exp-1 p,
+.chine-graph-exp-2 p,
+.chine-graph-exp-3 p {
+  margin-inline: 0;
+  padding-inline: 0;
+}
+
+.chine-graph-exp-2 {
+  border: solid var(--bright-green);
+}
+
+.chine-graph-exp-3 {
+  border: solid var(--red);
+}
+
+.chine-graph-1:hover~.chine-graph-exp-1,
+.chine-graph-2:hover~.chine-graph-exp-2,
+.chine-graph-3:hover~.chine-graph-exp-3 {
+  display: block;
+}
+
+.chine-graph-exp-1 p {
+  max-width: 45ch;
+  padding: 0;
+  margin: 0;
+}
+
+@media screen and (width<=1024px) {
+
+  .chine-p1,
+  .chine-p2 {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .chine-p1 img,
+  .chine-p2 .chine-graph {
+    padding: 0;
+    border: 5px solid var(--mid-green);
+  }
+
+  .tab-content {
+    padding-inline: 1.5rem;
+  }
+
+  .tab-content p,
+  .tab-content h3,
+  .tab-content h4 {
+    padding-left: 0;
+  }
+
+  .chine-p2 {
+    padding-inline-end: 0;
+  }
+
+  .chine-graph-exp-1,
+  .chine-graph-exp-2,
+  .chine-graph-exp-3 {
+    top: 105%;
+    width: 100%;
+    transform: translateX(-50%);
+  }
+}
+
+
+
+/* ----- FOOTER ----- */
+
+footer {
+  background-color: var(--dark-green);
+  color: var(--light-green);
+  margin-bottom: 5em;
+  padding: 5em 8% 0.5em;
+  border-radius: 0 0 10px 10px;
+  font-size: 1.1rem;
+}
+
+footer .logo {
+  width: 130px;
+  height: auto;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 2rem;
+  width: fit-content;
+  font-weight: 700;
+}
+
+.footer-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo-message {
+  display: flex;
+  gap: 2em;
+  align-items: center;
+  line-height: 150%;
+}
+
+.logo-message p {
+  width: 280px;
+}
+
+.brandmark {
+  text-align: center;
+  font-style: italic;
+  margin-top: 20px;
+  font-size: 1rem;
 }
