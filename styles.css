@@ -207,11 +207,214 @@ header p {
   background-color: var(--dark-green);
   color: var(--light-green);
   padding: 0.5em 1em;
-  border-radius: 10px 10px 0 0;
+  border-radius: 10px;
 }
 
 .map-section h2 {
   text-align: center;
+}
+
+.filter-checkboxes {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.checkbox input {
+  accent-color: var(--bright-green);
+}
+
+.checkbox input:checked {
+  border: 3px solid var(--bright-green);
+  background-color: var(--light-green);
+  color: #f0ff2a;
+}
+
+.map-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 2em 0.5em;
+}
+
+.map-container > svg {
+  width: 100%;
+  height: auto;
+}
+
+.map-container > svg path{
+  transition: opacity 0.3s ease-in-out, fill 0.2s ease-in-out;
+}
+
+.map-title {
+  text-align: center;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.map-annee-debut{
+  text-decoration: underline;
+}
+
+/* ------------------------légende */
+
+.legend{
+  border: var(--light-green) 3px solid;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  padding: 1em 2em;
+  margin-block: 2.25em;
+}
+
+.legend-title, .timeline-wrapper>p{
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-block: 0.4em 0.75em;
+}
+
+.legend ul{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  column-gap: 1.75em;
+  row-gap: 1em;
+  padding-left: 1em;
+  margin-block: 0.5em;
+}
+
+.legend ul li{
+  display: flex;
+  gap: 0.5em;
+}
+
+.swatch{
+  display: block;
+  content: "";
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--light-green);
+}
+
+.swatch-gain-10{
+  background-color: var(--dark-green);
+}
+
+.swatch-gain-5{
+  background-color: var(--mid-green);
+}
+
+.swatch-gain-0{
+  background-color: var(--light-green);
+}
+
+.swatch-loss-0{
+  background-color: var(--orange);
+}
+
+.swatch-loss-5{
+  background-color: var(--red);
+}
+
+.swatch-none{
+  background-color: var(--black);
+}
+
+/* ------------------------timeline filter */
+
+.legend-timeline-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 2.5em;
+  flex-wrap: wrap;
+}
+
+.timeline-wrapper{
+  width: 60%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 0.5em 3.5em;
+  margin-inline: auto;
+}
+
+.timeline{
+  width: 100%;
+  height: .12rem;
+  padding: 0.15rem;
+  list-style-type: none;
+  background-color: var(--orange);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.timeline:first-child{
+  left: 0;
+}
+
+.timeline li{
+  position: relative;
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline li::before{
+  position: absolute;
+  content: "";
+  width: 1.4em;
+  height: 1.4em;
+  border-radius: 99px;
+  left: 50%;
+  top: 0%;
+  background-color: var(--light-green);
+  border: solid 2px var(--orange);
+  z-index: 50;
+  transform: translate(-50%, -50%);
+}
+
+.timeline li:hover{
+  /* transform-origin: center;
+  transform: scale(1.2); */
+  cursor: pointer;
+}
+
+.timeline .title{
+  position: relative;
+  width: fit-content;
+  top: 1.5em;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.year-active::before{
+  background-color: var(--orange) !important;
+  border-color: #ecf39e !important;
+  border-width: 4.5px !important;
+  box-shadow: 0px 0px 0px 2px var(--orange);
+}
+
+.year-active .title{
+  text-decoration: underline;
 }
 
 /* ----- ONGLETS ----- */
