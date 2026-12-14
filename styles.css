@@ -1024,7 +1024,7 @@ footer .logo {
 /* ----- ABOUT ----- */
 
 .header-about {
-  background-image: url(https://picsum.photos/seed/picsum/1200);
+  background-image: url(images/header-about-background.jpg);
 }
 
 .selfies-container {
@@ -1035,15 +1035,14 @@ footer .logo {
 }
 
 .selfie {
-  width: 20%;
-  min-width: 200px;
-  /* text-align: center; */
+ width: 20%;
+ min-width: 200px;
+  text-align: center;
 }
 
 .selfie img {
   width: 100%;
-  clip-path: shape(
-    from 58.35% 5.75%,
+  clip-path: shape(from 58.35% 5.75%,
     line to 61.73% 15.36%,
     line to 70.35% 9.49%,
     curve to 83.87% 18.9% with 77.23% 4.8% / 86.38% 11.18%,
@@ -1074,6 +1073,42 @@ footer .logo {
     line to 38.28% 15.36%,
     line to 41.65% 5.75%,
     curve to 58.35% 5.75% with 44.35% -1.92% / 55.66% -1.92%,
-    close
-  );
+    close);
+    transition: clip-path 1s ease-in-out, border 0.5s ease, border-radius 0.2s ease;
+}
+.selfie:hover img {
+clip-path: shape(from 58.35% 5.75%,
+    line to 64.44% 7.35%,
+    line to 70.21% 9.76%,
+    curve to 83.17% 19.54% with 75.08% 12.2% / 79.49% 15.54%,
+    line to 86.94% 24.25%,
+    line to 90.02% 29.35%,
+    curve to 94.65% 44.18% with 92.4% 33.98% / 93.98% 39.02%,
+    line to 95.03% 50%,
+    line to 94.65% 55.82%,
+    curve to 90.02% 70.65% with 93.98% 60.98% / 92.4% 66.02%,
+    line to 86.94% 75.75%,
+    line to 83.17% 80.46%,
+    curve to 70.21% 90.24% with 79.49% 84.46% / 75.08% 87.8%,
+    line to 64.44% 92.65%,
+    line to 58.35% 94.25%,
+    curve to 41.65% 94.25% with 52.85% 95.29% / 47.15% 95.29%,
+    line to 35.57% 92.66%,
+    line to 29.79% 90.24%,
+    curve to 16.84% 80.46% with 24.93% 87.8% / 20.51% 84.47%,
+    line to 13.06% 75.76%,
+    line to 9.98% 70.65%,
+    curve to 5.35% 55.82% with 7.6% 66.02% / 6.02% 60.98%,
+    line to 4.97% 50%,
+    line to 5.35% 44.18%,
+    curve to 9.98% 29.35% with 6.02% 39.02% / 7.6% 33.98%,
+    line to 13.06% 24.24%,
+    line to 16.84% 19.54%,
+    curve to 29.79% 9.76% with 20.51% 15.53% / 24.93% 12.2%,
+    line to 35.57% 7.34%,
+    line to 41.65% 5.75%,
+    curve to 58.35% 5.75% with 47.15% 4.71% / 52.85% 4.71%,
+    close);
+    border: solid var(--bright-green) 20px;
+    border-radius: 50%;
 }
