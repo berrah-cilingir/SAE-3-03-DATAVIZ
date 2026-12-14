@@ -14,7 +14,7 @@ fetch('BRESIL-DONNEE.json')
             data: {
                 labels: labels,
                 datasets: [{
-                    label: 'Zone forestière',
+                    label: 'Zone forestière (km2)',
                     data: valeurs,
                     backgroundColor: '#941B0C',
                     borderWidth: 1
