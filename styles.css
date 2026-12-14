@@ -34,10 +34,9 @@
 
 :root {
   --light-green: #ecf39e;
-  --bright-green: #f0ff2a;
+  --bright-green: #F0FF2A;
   --mid-green: #4f772d;
   --dark-green: #132a13;
-  --orange: #F54B21 ;
   --red: #941b0c;
   --black: #220901;
 }
@@ -70,7 +69,6 @@ h2 {
   font-family: "Jomhuria", sans-serif;
   font-size: 4rem;
   margin-block: 1rem;
-  font-weight: 400;
 }
 
 h3 {
@@ -216,209 +214,6 @@ header p {
   text-align: center;
 }
 
-.filter-checkboxes {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  flex-wrap: wrap;
-  font-weight: 700;
-  font-size: 1.1rem;
-}
-
-.checkbox {
-  display: flex;
-  align-items: center;
-  gap: 0.25em;
-}
-
-.checkbox input {
-  accent-color: var(--bright-green);
-}
-
-.checkbox input:checked {
-  border: 3px solid var(--bright-green);
-  background-color: var(--light-green);
-  color: #f0ff2a;
-}
-
-.map-container {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-  margin: 2em 0.5em;
-}
-
-.map-container > svg {
-  width: 100%;
-  height: auto;
-}
-
-.map-container > svg path{
-  transition: opacity 0.3s ease-in-out, fill 0.2s ease-in-out;
-}
-
-.map-title {
-  text-align: center;
-  font-weight: 700;
-  font-style: italic;
-  font-size: 1.2rem;
-}
-
-.map-annee-debut{
-  text-decoration: underline;
-}
-
-/* ------------------------légende */
-
-.legend{
-  border: var(--light-green) 3px solid;
-  border-radius: 10px;
-  display: flex;
-  flex-direction: column;
-  max-width: 450px;
-  padding: 1em 2em;
-  margin-block: 2.25em;
-}
-
-.legend-title, .timeline-wrapper>p{
-  font-weight: 700;
-  font-size: 1.15rem;
-  margin-block: 0.4em 0.75em;
-}
-
-.legend ul{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr 1fr;
-  column-gap: 1.75em;
-  row-gap: 1em;
-  padding-left: 1em;
-  margin-block: 0.5em;
-}
-
-.legend ul li{
-  display: flex;
-  gap: 0.5em;
-}
-
-.swatch{
-  display: block;
-  content: "";
-  width: 20px;
-  height: 20px;
-  border: 1px solid var(--light-green);
-}
-
-.swatch-gain-10{
-  background-color: var(--dark-green);
-}
-
-.swatch-gain-5{
-  background-color: var(--mid-green);
-}
-
-.swatch-gain-0{
-  background-color: var(--light-green);
-}
-
-.swatch-loss-0{
-  background-color: var(--orange);
-}
-
-.swatch-loss-5{
-  background-color: var(--red);
-}
-
-.swatch-none{
-  background-color: var(--black);
-}
-
-/* ------------------------timeline filter */
-
-.legend-timeline-container{
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding-inline: 2.5em;
-  flex-wrap: wrap;
-}
-
-.timeline-wrapper{
-  width: 60%;
-  height: fit-content;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding-block: 0.5em 3.5em;
-  margin-inline: auto;
-}
-
-.timeline{
-  width: 100%;
-  height: .12rem;
-  padding: 0.15rem;
-  list-style-type: none;
-  background-color: var(--orange);
-  border-radius: 10px;
-  display: flex;
-  justify-content: space-between;
-}
-
-.timeline:first-child{
-  left: 0;
-}
-
-.timeline li{
-  position: relative;
-  width: fit-content;
-  height: fit-content;
-  display: flex;
-  flex-direction: column;
-}
-
-.timeline li::before{
-  position: absolute;
-  content: "";
-  width: 1.4em;
-  height: 1.4em;
-  border-radius: 99px;
-  left: 50%;
-  top: 0%;
-  background-color: var(--light-green);
-  border: solid 2px var(--orange);
-  z-index: 50;
-  transform: translate(-50%, -50%);
-}
-
-.timeline li:hover{
-  /* transform-origin: center;
-  transform: scale(1.2); */
-  cursor: pointer;
-}
-
-.timeline .title{
-  position: relative;
-  width: fit-content;
-  top: 1.5em;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 1.2em;
-  font-weight: 700;
-}
-
-.year-active::before{
-  background-color: var(--orange) !important;
-  border-color: #ecf39e !important;
-  border-width: 4.5px !important;
-  box-shadow: 0px 0px 0px 2px var(--orange);
-}
-
-.year-active .title{
-  text-decoration: underline;
-}
-
 /* ----- ONGLETS ----- */
 
 .tab-menu {
@@ -447,13 +242,23 @@ header p {
   padding: 1rem;
 }
 
+
 /* ----- ETUDES DE CAS ----- */
 
 .case-study-section {
-  border-radius: 10px;
-  padding: 0.5em 1em 2em;
+  border-radius: 0 0 10px 10px;
+  padding: 1em 4em 3em;
   background-color: var(--mid-green);
   color: var(--light-green);
+}
+
+.tab-content {
+  padding-block: 1rem;
+}
+
+.tab-content h3 {
+  margin-block: 2rem 1rem;
+  line-height: 70%;
 }
 
 .section-bresil {
@@ -471,22 +276,54 @@ header p {
   margin-block: 5vh;
 }
 
-.tab-content {
-  padding: 0.5rem;
-  border-radius: 0 10px 10px 10px;
+.chine-p1,
+.chine-p2, .chine-p3 {
+  display: flex;
+  width: 100%;
+  /* flex-wrap: wrap; */
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 1rem;
 }
 
-.tab-content h3 {
-  margin-block: 2rem 1rem;
-  line-height: 70%;
+.chine-p2 {
+  flex-direction: row-reverse;
+}
+
+.tab-content p {
+  max-width: 72ch;
+  width: auto;
+  font-size: 1.12rem;
+}
+
+.tab-content p,
+.tab-content h3,
+.tab-content h4 {
+  padding-left: 2.5rem;
+}
+
+.chine-p1 img,
+.chine-p2 .chine-graph {
+  position: relative;
+  width: 30%;
+  height: auto;
+  min-width: 345px;
+  align-self: center;
+  object-fit: contain;
+  background-color: var(--mid-green);
+  padding-block: 1.5rem 2rem;
+  padding-inline: 2rem 8rem;
+  right: -5%;
+  border-radius: 10px;
 }
 
 .chine-p2 .chine-graph {
-  left: -2%;
+  padding-inline: 8rem 2rem;
+  left: -5%;
   display: flex;
   flex-direction: row-reverse;
   align-items: flex-end;
-  /* justify-content: space-around; */
   gap: 20px;
   width: 30%;
   min-width: fit-content;
@@ -577,6 +414,11 @@ header p {
   }
 }
 
+@media screen and (width<=768px) {
+  .case-study-section {
+  padding: 1em 1em 3em;
+}
+}
 
 
 /* ----- FOOTER ----- */
@@ -628,59 +470,4 @@ footer .logo {
   font-style: italic;
   margin-top: 20px;
   font-size: 1rem;
-}
-
-/* ----- ABOUT ----- */
-
-.header-about {
-  background-image: url(https://picsum.photos/seed/picsum/1200);
-}
-
-.selfies-container {
-  display: flex;
-  justify-content: space-evenly;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.selfie {
- width: 20%;
- min-width: 200px;
-  /* text-align: center; */
-}
-
-.selfie img {
-  width: 100%;
-  clip-path: shape(from 58.35% 5.75%,
-    line to 61.73% 15.36%,
-    line to 70.35% 9.49%,
-    curve to 83.87% 18.9% with 77.23% 4.8% / 86.38% 11.18%,
-    line to 80.71% 28.59%,
-    line to 91.28% 28.7%,
-    curve to 96.44% 43.95% with 99.72% 28.79% / 103.21% 39.11%,
-    line to 87.96% 50%,
-    line to 96.44% 56.05%,
-    curve to 91.28% 71.3% with 103.21% 60.89% / 99.72% 71.21%,
-    line to 80.71% 71.41%,
-    line to 83.87% 81.1%,
-    curve to 70.35% 90.51% with 86.38% 88.82% / 77.24% 95.2%,
-    line to 61.73% 84.64%,
-    line to 58.35% 94.25%,
-    curve to 41.65% 94.25% with 55.66% 101.92% / 44.35% 101.92%,
-    line to 38.28% 84.64%,
-    line to 29.65% 90.51%,
-    curve to 16.14% 81.1% with 22.78% 95.2% / 13.63% 88.82%,
-    line to 19.3% 71.41%,
-    line to 8.72% 71.3%,
-    curve to 3.57% 56.05% with 0.29% 71.21% / -3.21% 60.89%,
-    line to 12.05% 50%,
-    line to 3.57% 43.95%,
-    curve to 8.72% 28.7% with -3.2% 39.11% / 0.29% 28.79%,
-    line to 19.3% 28.59%,
-    line to 16.14% 18.9%,
-    curve to 29.65% 9.49% with 13.62% 11.18% / 22.77% 4.8%,
-    line to 38.28% 15.36%,
-    line to 41.65% 5.75%,
-    curve to 58.35% 5.75% with 44.35% -1.92% / 55.66% -1.92%,
-    close);
 }
