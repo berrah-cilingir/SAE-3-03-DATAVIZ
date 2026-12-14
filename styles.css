@@ -1137,7 +1137,7 @@ padding-inline: 5dvw;
 padding-bottom: 4rem;
 }
 
-h4-mentions {
+.h4-mentions {
 font-family: "Georgia", sans-serif;
 font-size: 1.5rem;
 margin: 1.5rem 0 0.75rem;
@@ -1148,13 +1148,14 @@ width: fit-content;
 border-radius: 10px;
 }
 
-h3-mentions {
+.h3-mentions {
 font-family: "Georgia", sans-serif;
 font-size: 3rem;
 margin-top: 2rem;
 margin-bottom: 1.5rem;
 }
-p-mentions {
+
+.p-mentions {
 max-width: 700px;
 margin: 10px;
 padding: 10px;
@@ -1169,7 +1170,7 @@ line-height: 1.6;
   color: var(--bright-green);
 }
 
-nav-mention {
+.nav-mention {
 width: 100%;
 position: sticky;
 top: 0;
@@ -1184,6 +1185,11 @@ color: var(--black);
 nav a:hover {
 text-decoration: underline;
 color: var(--black);
+}
+
+.sources {
+  position: relative;
+  z-index: 5;
 }
 
 .sources ul {
@@ -1233,6 +1239,7 @@ width: 65%;
 max-width: 300px;
 margin: 2rem auto;
 }
+
 .bloc-decoration {
 top: 12px;
 right: -12px;
@@ -1246,9 +1253,7 @@ color: var(--light-green);
 padding: 4em 8% 1.5em;
 border-radius: 10px 10px 0 0;
 font-size: 1.1rem;
-z-index: 1;
 position: relative;
+padding-top: 200px;
 margin-bottom: 0;
 }
-
-
