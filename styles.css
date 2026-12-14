@@ -538,7 +538,7 @@ canvas{
 
 .bresil-p1 img{
     position: relative;
-    width: 30%;
+    width: 45%;
     height: auto;
     min-width: 345px;
     align-self: center;
@@ -557,11 +557,22 @@ canvas{
   /* align-items: center;
   justify-content: center; */
   position: relative;
-  gap: 1rem;
+  padding: 50px;
+  gap: 3rem;
 }
 
 .bresil-p2 {
   flex-direction: row-reverse;
+}
+.bresil-p3{
+  gap: 50px;
+  padding-right: 2.5rem;
+}
+iframe {
+    width: 1500px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    display: block;
 }
 
 /* SECTION CHINE */
@@ -605,7 +616,7 @@ canvas{
 .chine-p1 img,
 .chine-p2 .chine-graph {
   position: relative;
-  width: 30%;
+  width: 40%;
   height: auto;
   min-width: 345px;
   align-self: center;
