@@ -153,3 +153,43 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
+
+
+
+
+
+// généré par IA ,Code permettant de naviguer via le nav bar vers la chine ou le brésil tout en étant dasn l'autre section
+document.addEventListener("click", (event) => {
+  const tab = event.target.closest('.tab-menu [role="tab"]');
+  const navLink = event.target.closest('nav a[href="#bresil"], nav a[href="#chine"]');
+
+  const targetId = tab
+    ? tab.dataset.target
+    : navLink
+      ? navLink.getAttribute("href").slice(1)
+      : null;
+
+  if (!targetId) return;
+
+  event.preventDefault();
+
+  document.querySelectorAll('.tab-menu [role="tab"]').forEach((el) => {
+    el.classList.toggle("tab-active", el.dataset.target === targetId);
+  });
+
+  document.querySelectorAll(".tab-content").forEach((panel) => {
+    const active = panel.id === targetId;
+    panel.style.display = active ? "" : "none";
+  });
+
+  if (navLink) {
+    const panel = document.getElementById(targetId);
+    if (panel) panel.scrollIntoView({ behavior: "smooth" });
+  }
+});
+
+// Masquer la Chine au chargement par défaut
+document.addEventListener("DOMContentLoaded", () => {
+  const chine = document.getElementById("chine");
+  if (chine) chine.style.display = "none";
+});
