@@ -69,22 +69,25 @@ h1 {
   z-index: 100;
   width: fit-content;
   border-radius: 10px;
+  font-weight: 400;
 }
 
 h2 {
   font-family: "Jomhuria", sans-serif;
   font-size: 4rem;
   margin-block: 1rem;
+  font-weight: 400;
 }
 
 h3 {
   font-family: "Jomhuria", sans-serif;
   font-size: 3rem;
   margin-bottom: 1.5em;
+  font-weight: 400;
 }
 
 h4 {
-  font-weight: 700;
+  font-weight: 400;
   font-size: 1.25rem;
   margin-top: 0.5em;
 }
