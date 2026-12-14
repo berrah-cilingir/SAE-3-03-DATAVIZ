@@ -1041,6 +1041,7 @@ footer .logo {
  width: 20%;
  min-width: 200px;
   text-align: center;
+  z-index: 5;
 }
 
 .selfie img {
