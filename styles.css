@@ -846,7 +846,7 @@ canvas {
 }
 
 .chine-p1 img,
-.chine-p2 .chine-graph {
+.chine-p2 .chine-graph, .chine-p3 img {
   position: relative;
   width: 40%;
   height: auto;
@@ -922,13 +922,13 @@ canvas {
 
 @media screen and (width<=1024px) {
   .chine-p1,
-  .chine-p2 {
+  .chine-p2, .chine-p3 {
     justify-content: center;
     flex-wrap: wrap;
   }
 
   .chine-p1 img,
-  .chine-p2 .chine-graph {
+  .chine-p2 .chine-graph, .chine-p3 img {
     padding: 0;
     border: 5px solid var(--mid-green);
   }
