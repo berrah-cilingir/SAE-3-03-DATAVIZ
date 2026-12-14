@@ -309,3 +309,58 @@ footer .logo{
   margin-top: 20px;
   font-size: 1rem;
 }
+
+/* ----- ABOUT ----- */
+
+.header-about {
+  background-image: url(https://picsum.photos/seed/picsum/1200);
+}
+
+.selfies-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.selfie {
+ width: 20%;
+ min-width: 200px;
+  /* text-align: center; */
+}
+
+.selfie img {
+  width: 100%;
+  clip-path: shape(from 58.35% 5.75%,
+    line to 61.73% 15.36%,
+    line to 70.35% 9.49%,
+    curve to 83.87% 18.9% with 77.23% 4.8% / 86.38% 11.18%,
+    line to 80.71% 28.59%,
+    line to 91.28% 28.7%,
+    curve to 96.44% 43.95% with 99.72% 28.79% / 103.21% 39.11%,
+    line to 87.96% 50%,
+    line to 96.44% 56.05%,
+    curve to 91.28% 71.3% with 103.21% 60.89% / 99.72% 71.21%,
+    line to 80.71% 71.41%,
+    line to 83.87% 81.1%,
+    curve to 70.35% 90.51% with 86.38% 88.82% / 77.24% 95.2%,
+    line to 61.73% 84.64%,
+    line to 58.35% 94.25%,
+    curve to 41.65% 94.25% with 55.66% 101.92% / 44.35% 101.92%,
+    line to 38.28% 84.64%,
+    line to 29.65% 90.51%,
+    curve to 16.14% 81.1% with 22.78% 95.2% / 13.63% 88.82%,
+    line to 19.3% 71.41%,
+    line to 8.72% 71.3%,
+    curve to 3.57% 56.05% with 0.29% 71.21% / -3.21% 60.89%,
+    line to 12.05% 50%,
+    line to 3.57% 43.95%,
+    curve to 8.72% 28.7% with -3.2% 39.11% / 0.29% 28.79%,
+    line to 19.3% 28.59%,
+    line to 16.14% 18.9%,
+    curve to 29.65% 9.49% with 13.62% 11.18% / 22.77% 4.8%,
+    line to 38.28% 15.36%,
+    line to 41.65% 5.75%,
+    curve to 58.35% 5.75% with 44.35% -1.92% / 55.66% -1.92%,
+    close);
+}
