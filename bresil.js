@@ -14,7 +14,7 @@ fetch('BRESIL-DONNEE.json')
             data: {
                 labels: labels,
                 datasets: [{
-                    label: 'Zone forestière',
+                    label: 'Zone forestière (km²), 1990-2025',
                     data: valeurs,
                     backgroundColor: '#941B0C',
                     borderWidth: 1
@@ -25,7 +25,7 @@ fetch('BRESIL-DONNEE.json')
                 maintainAspectRatio: false,
                 scales: {
                     y: {
-                        min: 450000000,
+                        min: 450000000 ,
                         max: 650000000
                     }
                 }
