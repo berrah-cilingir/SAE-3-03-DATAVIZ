@@ -234,12 +234,14 @@
       color: var(--bright-green);
     }
 
-    /* NAVBAR PLEINE LARGEUR (NON STICKY) */
-    nav {
-      position: static;
-      width: 100%;
-      background-color: var(--bright-green);
-    }
+
+nav {
+        width: 100%;
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background-color: var(--bright-green);
+        }
 
     nav a {
       color: var(--black);
@@ -304,7 +306,7 @@
       }
     }
 
-    /* FOOTER PLEINE LARGEUR */
+
     footer {
       width: 100%;
       background-color: var(--mid-green);

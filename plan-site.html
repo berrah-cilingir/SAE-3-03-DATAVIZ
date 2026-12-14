@@ -1,0 +1,256 @@
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="styles.css">
+        <title>Plan du site</title>
+    </head>
+
+    <body>
+        <nav>
+            <ul>
+            <li class="home-link">
+                <a href="index.html">
+                <span><img src="images/logo.svg" alt="" class="logo" /></span>
+                <span>Branche-toi</span>
+            </a>
+            </li>
+            <li><a href="index.html#map">Carte du monde</a></li>
+            <li><a href="index.html#bresil">Le Brésil</a></li>
+            <li><a href="index.html#chine">La Chine</a></li>
+            <li><a href="about.html">À propos</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-content">
+        <section class="sitemap-section" id="plan-du-site">
+    <h3 >Plan du site</h3>
+
+
+    <ul>
+
+        <a href="index.html"><h4>Accueil</h4></a>
+        <ul>
+            <li><a href="index.html#map">L'évolution des forêts dans le monde (Carte interactive 1990–2020)</a></li><br>
+            <li>
+            <span>Études de cas</span><br><br>
+            <ul>
+                <li><a href="index.html#bresil">Le Brésil : la déforestation amazonienne</a></li><br>
+                <li><a href="index.html#chine">La Chine : un modèle de reforestation</a></li>
+            </ul>
+            </li>
+        </ul>
+
+
+
+        <a href="about.html"><h4>Qui sommes-nous&nbsp;?</H4></a>
+        <ul>
+            <li><a href="about.html">Présentation du projet </a></li>
+            <br>
+            <li><a href="about.html">Notre équipe</a></li>
+        </ul>
+
+
+
+        <a href="mentions.html"><h4>Mentions légales</H4></a>
+        <ul>
+            <li><a href="mentions.html">Éditeur du site</a></li>
+            <br>
+            <li><a href="mentions.html">Hébergement</a></li>
+            <br>
+            <li><a href="mentions.html">Droits d'auteur et crédits</a></li>
+            <br>
+            <li><a href="mentions.html">Protection des données (RGPD)</a></li>
+        </ul>
+
+    </ul>
+    </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+        <div class="logo-message">
+            <img src="images/logo.svg" alt="" class="logo" />
+            <p>
+            Arrêter la dégradation de l'environnement dans le monde et
+            construire un avenir où les êtres humains pourront vivre en harmonie
+            avec la nature. - WWF
+            </p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">Qui sommes-nous ?</a>
+            <a href="mentions.html">Mentions légales</a>
+            <a href="about.html">Plan du site</a>
+            <a href="about.html">Politique de confidentialité</a>
+        </div>
+        </div>
+        <p class="brandmark">© 2026 Branche-toi !</p>
+    </footer>
+    </body>
+
+    <style>
+        *,
+        *::before,
+        *::after {
+        box-sizing: border-box;
+        }
+
+        :root {
+        --light-green: #ecf39e;
+        --bright-green: #F0FF2A;
+        --mid-green: #4f772d;
+        --dark-green: #132a13;
+        --orange: #F54B21;
+        --red: #941b0c;
+        --black: #220901;
+        }
+
+        @font-face {
+        font-family: "Georgia";
+        src: url("fonts/georgia.woff2") format("woff2");
+        font-weight: 400;
+        }
+
+        @font-face {
+        font-family: "Georgia";
+        src: url("fonts/georgia-bold.woff2") format("woff2");
+        font-weight: 700;
+        }
+
+        @font-face {
+        font-family: "Georgia";
+        src: url("fonts/georgia-italic.woff2") format("woff2");
+        font-weight: 400;
+        font-style: italic;
+        }
+
+        @font-face {
+        font-family: "Georgia";
+        src: url("fonts/georgia-bold-italic.woff2") format("woff2");
+        font-weight: 700;
+        font-style: italic;
+        }
+
+        body {
+        margin: 0;
+        padding-inline: 0;
+        width: 100%;
+        overflow-x: hidden;
+        background-color: var(--dark-green);
+        color: var(--light-green);
+        font-family: "Georgia", serif;
+        }
+
+        .page-content {
+        position: relative;
+        padding-inline: 5dvw;
+        padding-bottom: 4rem;
+        }
+
+        h4 {
+        font-family: "Georgia", sans-serif;
+        font-size: 1.5rem;
+        margin: 1.5rem 0 0.75rem;
+        padding: 0.2em 0.5em;
+        background-color: var(--mid-green);
+        z-index: 10;
+        width: fit-content;
+        border-radius: 10px;
+        }
+
+        h3 {
+        font-family: "Georgia", sans-serif;
+        font-size: 3rem;
+        margin-top: 2rem;
+        margin-bottom: 1.5rem;
+        }
+        a {
+        color: white;
+        }
+
+        a:hover {
+        color: var(--bright-green);
+        }
+
+nav {
+        width: 100%;
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background-color: var(--bright-green);
+        }
+
+        nav a {
+        color: var(--black);
+        }
+
+        nav a:hover {
+        text-decoration: underline;
+        color: var(--black);
+        }
+
+
+
+
+        footer {
+        width: 100%;
+        background-color: var(--mid-green);
+        color: var(--light-green);
+        padding: 4em 8% 1.5em;
+        border-radius: 10px 10px 0 0;
+        font-size: 1.1rem;
+        z-index: 1;
+        position: relative;
+        margin-bottom: 0;
+        }
+
+        footer .logo {
+        width: 130px;
+        height: auto;
+        }
+
+        .footer-links {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 2rem;
+        column-gap: 2rem;
+        width: fit-content;
+        font-weight: 700;
+        }
+
+        .footer-content {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 2rem;
+        }
+
+        .logo-message {
+        display: flex;
+        gap: 2em;
+        align-items: center;
+        line-height: 150%;
+        }
+
+        .logo-message p {
+        width: 280px;
+        margin: 0;
+        padding: 0;
+        }
+
+        .brandmark {
+        text-align: center;
+        font-style: italic;
+        margin-top: 2rem;
+        margin-inline: auto;
+        font-size: 1rem;
+        }
+    </style>
+    </html>
