@@ -1,149 +1,162 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Branche-toi!</title>
-    <link rel="stylesheet" href="styles.css" />
-    <!-- TYPO GG FONT -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap"
-      rel="stylesheet"
-    />
-    <script src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <ul>
-        <li class="home-link">
-          <a href="index.html">
-            <span><img src="images/logo.svg" alt="" class="logo" /></span>
-            <span>Branche-toi</span></a
-          >
-        </li>
-        <li><a href="#map">Carte du monde</a></li>
-        <li><a href="#bresil">Le Brésil</a></li>
-        <li><a href="#chine">La Chine</a></li>
-        <li><a href="about.html">À propos</a></li>
-      </ul>
-    </nav>
-    <header>
-      <h1>Branche-toi !</h1>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Branche-toi!</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- TYPO GG FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap" rel="stylesheet" />
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <li class="home-link">
+        <a href="index.php?action=">
+          <span><img src="images/logo.svg" alt="" class="logo" /></span>
+          <span>Branche-toi</span></a>
+      </li>
+      <li><a href="#map">Carte du monde</a></li>
+      <li><a href="#bresil">Le Brésil</a></li>
+      <li><a href="#chine">La Chine</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Branche-toi !</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium
+      ipsa, nobis itaque laboriosam explicabo, tenetur dolorum possimus
+      pariatur a ipsum aut saepe aspernatur reprehenderit cupiditate! Iure
+      mollitia cumque minus, accusantium repudiandae necessitatibus impedit
+      cum ab culpa, qui dolorum nesciunt distinctio numquam libero quae
+      aperiam. Placeat reiciendis sit molestiae laboriosam ipsum!
+    </p>
+  </header>
+
+  <!-- <section class="map-section" id="map">
+    <h2>L'évolution des forêts dans le monde</h2>
+  </section> -->
+
+  <section class="case-study-section">
+    <h2>Études de cas</h2>
+
+    <ul class="tab-menu" role="tablist">
+      <li class="tab-active" data-target="bresil" role="tab">
+        <a href="">Brésil</a>
+      </li>
+      <li data-target="chine" role="tab">
+        <a href="">Chine</a>
+      </li>
+    </ul>
+
+    <section class="section-bresil tab-content" id="bresil" role="tabpanel">
+      <h3>Le Brésil: la déforestation amazonienne</h3>
       <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium
-        ipsa, nobis itaque laboriosam explicabo, tenetur dolorum possimus
-        pariatur a ipsum aut saepe aspernatur reprehenderit cupiditate! Iure
-        mollitia cumque minus, accusantium repudiandae necessitatibus impedit
-        cum ab culpa, qui dolorum nesciunt distinctio numquam libero quae
-        aperiam. Placeat reiciendis sit molestiae laboriosam ipsum!
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Exercitationem sapiente maxime voluptate vel consequuntur! Inventore
+        saepe vel molestias sapiente error deserunt nulla sunt porro
+        consequuntur.
       </p>
-    </header>
-
-    <section class="map-section" id="map">
-      <h2>L'évolution des forêts dans le monde</h2>
-        <div class="filter-checkboxes">
-          <div class="checkbox"><input type="radio" id="all" name="filter" checked><label for="all">Tout</label></div>
-          <div class="checkbox"><input type="radio" id="less" name="filter" ><label for="less">Pays en perte</label></div>
-          <div class="checkbox"><input type="radio" id="more" name="filter" ><label for="more">Pays en gain</label></div>
-        </div>
-      <div class="map-container"></div>
-      </div>
-      <p class="map-title">Évolution des couvertures forestières des pays du monde en fonction de leur superficie entre <span id="map-annee-debut" class="map-annee-debut">1990</span> et <span id="map-annee-fin">2020</span></p>
-
-      <div class="legend-timeline-container">
-        <div class="legend">
-          <p class="legend-title">
-            Légende
-          </p>
-          <ul>
-            <li><span class="swatch swatch-gain-10"></span>Évolution >= 10%</li>
-            <li><span class="swatch swatch-gain-5"></span>Évolution >= 5%</li>
-            <li><span class="swatch swatch-gain-0"></span>Évolution >= 0%</li>
-            <li><span class="swatch swatch-loss-0"></span>Évolution < 0%</li>
-            <li><span class="swatch swatch-loss-5"></span>Évolution <= -5%</li>
-            <li><span class="swatch swatch-none"></span>Pas de données</li>
-          </ul>
-        </div>
-        <div class="timeline-wrapper">
-          <p>Évolution des forêts depuis:</p>
-          <ul class="timeline">
-            <li data-year=1990 class="year-active"><span class="title">1990</span></li>
-            <li data-year=1995><span class="title">1995</span></li>
-            <li data-year=2000><span class="title">2000</span></li>
-            <li data-year=2005><span class="title">2005</span></li>
-            <li data-year=2010><span class="title">2010</span></li>
-          </ul>
-        </div>
-      </div>
+      <img src="" alt="" />
+      <img src="" alt="" />
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eum at
+        fugit labore. Harum illo molestias velit facilis, non aut eius ipsam
+        totam incidunt alias!
+      </p>
     </section>
 
-    <section class="case-study-section">
-      <h2>Études de cas</h2>
-
-      <ul class="tab-menu" role="tablist">
-        <li class="tab-active" data-target="bresil" role="tab">
-          <a href="">Brésil</a>
-        </li>
-        <li data-target="chine" role="tab">
-          <a href="">Chine</a>
-        </li>
-      </ul>
-
-      <section class="section-bresil tab-content" id="bresil" role="tabpanel">
-        <h3>Le Brésil: la déforestation amazonienne</h3>
-        <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-          Exercitationem sapiente maxime voluptate vel consequuntur! Inventore
-          saepe vel molestias sapiente error deserunt nulla sunt porro
-          consequuntur.
-        </p>
-        <img src="" alt="" />
-        <img src="" alt="" />
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eum at
-          fugit labore. Harum illo molestias velit facilis, non aut eius ipsam
-          totam incidunt alias!
-        </p>
-      </section>
-
-      <section class="section-chine tab-content" id="chine" role="tabpanel">
-        <h3>La Chine: un modèle de reforestion</h3>
-        <p>
-          Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-          Exercitationem sapiente maxime voluptate vel consequuntur! Inventore
-          saepe vel molestias sapiente error deserunt nulla sunt porro
-          consequuntur.
-        </p>
-        <img src="" alt="" />
-        <img src="" alt="" />
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eum at
-          fugit labore. Harum illo molestias velit facilis, non aut eius ipsam
-          totam incidunt alias!
-        </p>
-      </section>
-    </section>
-
-    <footer>
-      <div class="footer-content">
-        <div class="logo-message">
-          <img src="images/logo.svg" alt="" class="logo" />
+    <section class="section-chine tab-content" id="chine" role="tabpanel">
+      <h3>La Chine&nbsp;: un modèle de reforestion</h3>
+      <div class="chine-p1">
+        <div>
+          <h4>Le Programme des Trois Nords</h4>
           <p>
-            Arrêter la dégradation de l'environnement dans le monde et
-            construire un avenir où les êtres humains pourront vivre en harmonie
-            avec la nature. - WWF
+            Depuis 1978, pour faire face à l’avancée du désert de Gobi (Nord du pays) et dans un second temps pour
+            lutter contre le réchauffement climatique, la Chine mène un immense plan de reforestation appelé “le
+            Programme des Trois Nord” ou encore “la Grande Muraille verte” (en référence à la Grande Muraille de Chine).
+            Ces nouvelles forêts doivent freiner l'expansion du désert qui provoque des tempêtes de sable dans les
+            régions alentour et rend les terres arides. Prévu jusqu'en 2050, cet énorme projet a déjà permis de planter
+            plus de 66 millions d’arbres. En 2023, les autorités chinoises ont indiqué que le programme avait planté
+            environ 32 millions d’hectares de forêts.
           </p>
         </div>
-        <div class="footer-links">
-          <a href="#">Qui sommes-nous ?</a>
-          <a href="#">Mentions légales</a>
-          <a href="#">Plan du site</a>
-          <a href="#">Politique de confidentialité</a>
-        </div>
+        <img src="images/Gobi_desert.jpg" alt="" />
       </div>
-      <p class="brandmark">© 2026 Branche-toi !</p>
-    </footer>
-  </body>
+      <div class="chine-p2">
+        <div>
+          <h4>L'évolution</h4>
+          <p>
+            En presque 50&nbsp;ans, la couverture forestière est passée d'approximativement 10&nbsp;% à 25&nbsp;% du
+            territoire. De 1990 à 2025, la taille des zones forestières augmente de 700000&nbsp;km². À eux seuls, ces
+            efforts représentent un quart de l'augmentation mondiale de la surface foliaire observée depuis le début du
+            siècle. Ces nouvelles plantations ont une croissance 66&nbsp;% plus rapide que les forêts naturelles, et
+            également, une réaction plus forte à l’augmentation du dioxyde de carbone atmosphérique. Cela est dû aux
+            choix des espèces plantées, eucalyptus et peupliers, et de l'entretien particulier qui leur sont destiné
+            (fertilisation, élimination de la végétation concurrente…).
+          </p>
+        </div>
+        <div class="chine-graph">
+          <img src="images/tree-1@3x.png" alt="" class="chine-graph-1">
+          <img src="images/tree-2@3x.png" alt="" class="chine-graph-2">
+          <img src="images/tree-3@3x.png" alt="" class="chine-graph-3">
+          <div class="chine-graph-exp-1">
+            <p>Chine</p>
+            <p>Superficie&nbsp;: 9600000&nbsp;km²</p>
+          </div>
+          <div class="chine-graph-exp-2">
+            <p>Date&nbsp;: 2025</p>
+            <p>Superficie forestière&nbsp;: 2271530&nbsp;km²</p>
+            <p>Pourcentage de couverture forestière&nbsp;: 23,66&nbsp;%</p>
+          </div>
+          <div class="chine-graph-exp-3">
+            <p>Date&nbsp;: 1990</p>
+            <p>Superficie forestière&nbsp;: 1571405,9&nbsp;km²</p>
+            <p>Pourcentage de couverture forestière&nbsp;: 16,37&nbsp;%</p>
+          </div>
+        </div>
+        
+      </div>
+      <div class="chine-p3">
+        <div>
+          <h4>Les points négatifs</h4>
+          <p>
+            Cependant ce projet comporte aussi quelques points négatifs. En effet, sur le long terme, ces nouvelles
+            forêts artificielles ne valent pas les forêts naturelles. Elles sont par exemple plus sensibles aux
+            sécheresses et beaucoup moins résilientes. Pour reboiser il vaut mieux imiter les forêts naturelles en
+            privilégiant la qualité à la quantité. Il est recommandé de sélectionner des plantations mélangées,
+            structurellement diversifiées et plus susceptible de former un écosystème.
+          </p>
+        </div>
+        <!-- <img src="images/Gobi_desert.jpg" alt="" /> -->
+      </div>
+    </section>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="logo-message">
+        <img src="images/logo.svg" alt="" class="logo" />
+        <p>
+          Arrêter la dégradation de l'environnement dans le monde et
+          construire un avenir où les êtres humains pourront vivre en harmonie
+          avec la nature. - WWF
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Qui sommes-nous ?</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Plan du site</a>
+        <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+    <p class="brandmark">© 2026 Branche-toi !</p>
+  </footer>
+</body>
+
 </html>
