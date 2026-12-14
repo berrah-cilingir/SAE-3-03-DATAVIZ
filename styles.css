@@ -877,7 +877,8 @@ canvas {
 .chine-graph-exp-2,
 .chine-graph-exp-3 {
   max-width: 100%;
-  background-color: var(--mid-green);
+  background-color: var(--black);
+  opacity: 90%;
   border: solid var(--light-green);
   border-radius: 10px;
   padding: 10px;
