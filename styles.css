@@ -113,9 +113,9 @@ nav {
 }
 
 @media screen and (max-width: 768px) {
-  nav {
-    font-size: 1.3rem;
-  }
+  nav{
+    font-size : 1.50rem;
+}
 }
 
 nav ul {
