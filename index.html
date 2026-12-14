@@ -43,6 +43,40 @@
 
     <section class="map-section" id="map">
       <h2>L'évolution des forêts dans le monde</h2>
+        <div class="filter-checkboxes">
+          <div class="checkbox"><input type="radio" id="all" name="filter" checked><label for="all">Tout</label></div>
+          <div class="checkbox"><input type="radio" id="less" name="filter" ><label for="less">Pays en perte</label></div>
+          <div class="checkbox"><input type="radio" id="more" name="filter" ><label for="more">Pays en gain</label></div>
+        </div>
+      <div class="map-container"></div>
+      </div>
+      <p class="map-title">Évolution des couvertures forestières des pays du monde en fonction de leur superficie entre <span id="map-annee-debut" class="map-annee-debut">1990</span> et <span id="map-annee-fin">2020</span></p>
+
+      <div class="legend-timeline-container">
+        <div class="legend">
+          <p class="legend-title">
+            Légende
+          </p>
+          <ul>
+            <li><span class="swatch swatch-gain-10"></span>Évolution >= 10%</li>
+            <li><span class="swatch swatch-gain-5"></span>Évolution >= 5%</li>
+            <li><span class="swatch swatch-gain-0"></span>Évolution >= 0%</li>
+            <li><span class="swatch swatch-loss-0"></span>Évolution < 0%</li>
+            <li><span class="swatch swatch-loss-5"></span>Évolution <= -5%</li>
+            <li><span class="swatch swatch-none"></span>Pas de données</li>
+          </ul>
+        </div>
+        <div class="timeline-wrapper">
+          <p>Évolution des forêts depuis:</p>
+          <ul class="timeline">
+            <li data-year=1990 class="year-active"><span class="title">1990</span></li>
+            <li data-year=1995><span class="title">1995</span></li>
+            <li data-year=2000><span class="title">2000</span></li>
+            <li data-year=2005><span class="title">2005</span></li>
+            <li data-year=2010><span class="title">2010</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section class="case-study-section">
