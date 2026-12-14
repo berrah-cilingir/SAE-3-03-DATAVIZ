@@ -246,8 +246,7 @@ header p {
 }
 
 .map-container > svg path{
-  transition: opacity 0.3s ease-in-out;
-  transition: fill 0.2s ease-in-out;
+  transition: opacity 0.3s ease-in-out, fill 0.2s ease-in-out;
 }
 
 .map-title {
