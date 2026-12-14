@@ -1115,3 +1115,139 @@ clip-path: shape(from 58.35% 5.75%,
     border: solid var(--bright-green) 20px;
     border-radius: 50%;
 }
+/* MENTIONS LÉGALES */
+
+.mention-base {
+margin: 0;
+padding-inline: 0;
+width: 100%;
+overflow-x: hidden;
+background-color: var(--dark-green);
+color: var(--light-green);
+font-family: "Georgia", serif;
+}
+.mention-base p {
+max-width: 80ch;
+}
+
+.page-content {
+position: relative;
+padding-inline: 5dvw;
+padding-bottom: 4rem;
+}
+
+h4-mentions {
+font-family: "Georgia", sans-serif;
+font-size: 1.5rem;
+margin: 1.5rem 0 0.75rem;
+padding: 0.2em 0.5em;
+background-color: var(--mid-green);
+z-index: 10;
+width: fit-content;
+border-radius: 10px;
+}
+
+h3-mentions {
+font-family: "Georgia", sans-serif;
+font-size: 3rem;
+margin-top: 2rem;
+margin-bottom: 1.5rem;
+}
+p-mentions {
+max-width: 700px;
+margin: 10px;
+padding: 10px;
+line-height: 1.6;
+}
+
+.mention-base .page-content a {
+  color: white;
+}
+
+.mention-base .page-content a:hover {
+  color: var(--bright-green);
+}
+
+nav-mention {
+width: 100%;
+position: sticky;
+top: 0;
+z-index: 999;
+background-color: var(--bright-green);
+}
+
+nav a {
+color: var(--black);
+}
+
+nav a:hover {
+text-decoration: underline;
+color: var(--black);
+}
+
+.sources ul {
+max-width: 700px;
+line-height: 1.5;
+}
+
+.sources li a {
+text-decoration: underline 2px var(--bright-green);
+}
+
+/* IMAGE DÉPLACÉE PLUS BAS */
+.image-container {
+position: absolute;
+top: 240px;
+right: 5dvw;
+width: 30%;
+max-width: 350px;
+}
+
+.image-container img {
+width: 100%;
+height: auto;
+display: block;
+position: relative;
+z-index: 2;
+border-radius: 12px;
+}
+
+.bloc-decoration {
+position: absolute;
+width: 100%;
+height: 100%;
+background-color: #527D3A;
+top: 20px;
+right: -20px;
+border-radius: 12px;
+z-index: 1;
+}
+
+@media screen and (max-width: 900px) {
+.image-container {
+position: relative;
+top: 20px;
+right: auto;
+width: 65%;
+max-width: 300px;
+margin: 2rem auto;
+}
+.bloc-decoration {
+top: 12px;
+right: -12px;
+}
+}
+
+.footer-mentions {
+width: 100%;
+background-color: var(--mid-green);
+color: var(--light-green);
+padding: 4em 8% 1.5em;
+border-radius: 10px 10px 0 0;
+font-size: 1.1rem;
+z-index: 1;
+position: relative;
+margin-bottom: 0;
+}
+
+
