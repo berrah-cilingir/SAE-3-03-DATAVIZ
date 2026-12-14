@@ -40,19 +40,21 @@ async function chargerCarte() {
 document.addEventListener("DOMContentLoaded", function () {
   tabs();
   chargerCarte();
+  
+  // BURGER MENU
+  const nav = document.getElementById("nav");
+  const burger_menu = document.querySelector(".icons");
+  const links = document.querySelectorAll("nav li a");
 
-  // Adapter la valeur checked en fonction de si le bouton est coché ou non
+  burger_menu.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
 
-  // checkboxe1.addEventListener("change", function(){
-  //   console.log(checkboxe1);
-  //   checkboxe1.checked = !(checkboxe1.checked)
-  // })
-  // checkboxe2.addEventListener("change", function(){
-  //   checkboxe2.checked = !(checkboxe2.checked)
-  // })
-  // checkboxe3.addEventListener("change", function(){
-  //   checkboxe3.checked = !(checkboxe3.checked)
-  // })
+  links.forEach((link) => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("active");
+    });
+  });
 
   const checkboxe1 = document.getElementById("all");
   const checkboxe2 = document.getElementById("less");
@@ -153,15 +155,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
-
-
-
-
-
 // généré par IA ,Code permettant de naviguer via le nav bar vers la chine ou le brésil tout en étant dasn l'autre section
 document.addEventListener("click", (event) => {
   const tab = event.target.closest('.tab-menu [role="tab"]');
-  const navLink = event.target.closest('nav a[href="#bresil"], nav a[href="#chine"]');
+  const navLink = event.target.closest(
+    'nav a[href="#bresil"], nav a[href="#chine"]',
+  );
 
   const targetId = tab
     ? tab.dataset.target
