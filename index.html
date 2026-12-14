@@ -12,14 +12,16 @@
       href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap"
       rel="stylesheet"
     />
+    <script src="script.js"></script>
   </head>
   <body>
     <nav>
       <ul>
         <li class="home-link">
           <a href="index.php?action=">
-            <span><img src="images/logo.svg" alt="" class="logo"/></span>
-            <span>Branche-toi</span></a>
+            <span><img src="images/logo.svg" alt="" class="logo" /></span>
+            <span>Branche-toi</span></a
+          >
         </li>
         <li><a href="#map">Carte du monde</a></li>
         <li><a href="#bresil">Le Brésil</a></li>
@@ -28,21 +30,100 @@
       </ul>
     </nav>
     <header>
-        <img src="images/header-background.jpg" alt="" class="header-background">
-        <h1>Branche-toi !</h1>
+      <h1>Branche-toi !</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium
+        ipsa, nobis itaque laboriosam explicabo, tenetur dolorum possimus
+        pariatur a ipsum aut saepe aspernatur reprehenderit cupiditate! Iure
+        mollitia cumque minus, accusantium repudiandae necessitatibus impedit
+        cum ab culpa, qui dolorum nesciunt distinctio numquam libero quae
+        aperiam. Placeat reiciendis sit molestiae laboriosam ipsum!
+      </p>
     </header>
 
-    <section class="section-map" id="map">
-
+    <section class="map-section" id="map">
+      <h2>L'évolution des forêts dans le monde</h2>
     </section>
 
-    <section class="section-bresil" id="bresil">
+    <section class="case-study-section">
+      <h2>Études de cas</h2>
 
+      <ul class="tab-menu" role="tablist">
+        <li class="tab-active" data-target="bresil" role="tab">
+          <a href="">Brésil</a>
+        </li>
+        <li data-target="chine" role="tab">
+          <a href="">Chine</a>
+        </li>
+      </ul>
+
+      <section class="section-bresil tab-content" id="bresil" role="tabpanel">
+        <h3>Le Brésil: la déforestation amazonienne</h3>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+          Exercitationem sapiente maxime voluptate vel consequuntur! Inventore
+          saepe vel molestias sapiente error deserunt nulla sunt porro
+          consequuntur.
+        </p>
+        <img src="" alt="" />
+        <img src="" alt="" />
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eum at
+          fugit labore. Harum illo molestias velit facilis, non aut eius ipsam
+          totam incidunt alias!
+        </p>
+      </section>
+
+      <section class="section-chine tab-content" id="chine" role="tabpanel">
+        <h3>La Chine: un modèle de reforestion</h3>
+        <div class="chine-p1">
+          <div>
+            <h4>Le Programme des Trois Nords</h4>
+            <p>
+              Depuis 1978, pour faire face à l’avancée du désert de Gobi (Nord du pays) et dans un second temps pour lutter contre le réchauffement climatique, la Chine mène un immense plan de reforestation appelé “le Programme des Trois Nord” ou encore “la Grande Muraille verte” (en référence à la Grande Muraille de Chine). Ces nouvelles forêts doivent freiner l'expansion du désert qui provoque des tempêtes de sable dans les régions alentour et rend les terres arides. Prévu jusqu'en 2050, cet énorme projet a déjà permis de planter plus de 66 millions d’arbres. En 2023, les autorités chinoises ont indiqué que le programme avait planté environ 32 millions d’hectares de forêts.
+            </p>
+          </div>
+          <img src="images/Gobi_desert.jpg" alt="" />
+        </div>
+        <div class="chine-p2">
+          <div>
+            <h4>L'évolution'</h4>
+            <p>
+              Depuis 1978, pour faire face à l’avancée du désert de Gobi (Nord du pays) et dans un second temps pour lutter contre le réchauffement climatique, la Chine mène un immense plan de reforestation appelé “le Programme des Trois Nord” ou encore “la Grande Muraille verte” (en référence à la Grande Muraille de Chine). Ces nouvelles forêts doivent freiner l'expansion du désert qui provoque des tempêtes de sable dans les régions alentour et rend les terres arides. Prévu jusqu'en 2050, cet énorme projet a déjà permis de planter plus de 66 millions d’arbres. En 2023, les autorités chinoises ont indiqué que le programme avait planté environ 32 millions d’hectares de forêts.
+            </p>
+          </div>
+          <!-- <img src="images/Gobi_desert.jpg" alt="" /> -->
+        </div>
+        <div class="chine-p3">
+          <div>
+            <h4>Les points négatifs</h4>
+            <p>
+              Cependant ce projet comporte aussi quelques points négatifs. En effet, sur le long terme, ces nouvelles forêts artificielles ne valent pas les forêts naturelles. Elles sont par exemple plus sensibles aux sécheresses et beaucoup moins résilientes. Pour reboiser il vaut mieux imiter les forêts naturelles en privilégiant la qualité à la quantité. Il est recommandé de sélectionner des plantations mélangées, structurellement diversifiées et plus susceptible de former un écosystème.
+            </p>
+          </div>
+          <!-- <img src="images/Gobi_desert.jpg" alt="" /> -->
+        </div>
+      </section>
     </section>
 
-    <section class="section-chine" id="chine">
-        
-    </section>
-    
+    <footer>
+      <div class="footer-content">
+        <div class="logo-message">
+          <img src="images/logo.svg" alt="" class="logo" />
+          <p>
+            Arrêter la dégradation de l'environnement dans le monde et
+            construire un avenir où les êtres humains pourront vivre en harmonie
+            avec la nature. - WWF
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Qui sommes-nous ?</a>
+          <a href="#">Mentions légales</a>
+          <a href="#">Plan du site</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+      <p class="brandmark">© 2026 Branche-toi !</p>
+    </footer>
   </body>
 </html>
